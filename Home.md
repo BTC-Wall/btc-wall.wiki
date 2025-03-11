@@ -1,6 +1,6 @@
 <html><body>
 <!--StartFragment--><h2 data-start="76" data-end="89">Overview</h2>
-<p data-start="90" data-end="382"><strong data-start="90" data-end="127"><a data-start="92" data-end="125" rel="noopener" target="_new" href="https://btc-wall.com/">BTC Wall</a></strong> is a lightweight and secure web-based Bitcoin wallet that allows users to create and manage wallets without registration. Designed for simplicity and privacy, BTC Wall enables instant access to Bitcoin funds from any device with an internet connection.</p>
+<p data-start="90" data-end="382"><strong data-start="90" data-end="127"><a data-start="92" data-end="125" rel="noopener" target="_new" href="https://btc-wall.com/">BTC Wall</a></strong> is a lightweight and secure web-based Bitcoin wallet that allows users to create and manage wallets without registration. Designed for simplicity and privacy, BTC Wall enables instant access to Bitcoin funds from any device with an internet connection. The wallet works directly in the user's browser, no download or installation is needed.</p>
 <h2 data-start="384" data-end="400">Development</h2>
 <p data-start="401" data-end="536">BTC Wall has been in development since <strong data-start="440" data-end="457">February 2024</strong>, with a focus on providing a non-custodial, user-friendly wallet experience.</p>
 <h2 data-start="538" data-end="558">Version History</h2>
