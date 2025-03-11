@@ -34,7 +34,7 @@ Bech32 (P2WPKH) | Native SegWit addresses starting with bc1.
 <h2 data-start="1777" data-end="1797">Getting Started</h2>
 <ol data-start="1798" data-end="2045">
 <li data-start="1798" data-end="1847">Visit <strong data-start="1807" data-end="1844"><a data-start="1809" data-end="1842" rel="noopener" target="_new" href="https://btc-wall.com/">BTC Wall</a></strong>.</li>
-<li data-start="1848" data-end="1912">Click <strong data-start="1857" data-end="1878">"Generate Wallet"</strong> to create a new Seed phrase and Bitcoin wallet.</li>
+<li data-start="1848" data-end="1912">Click <strong data-start="1857" data-end="1878">"Generate Wallet"</strong> to create a new Bitcoin wallet.</li>
 <li data-start="1913" data-end="1991">Save your Seed phrase securely – it is the only way to access your funds.</li>
 <li data-start="1992" data-end="2045">Start receiving and sending Bitcoin immediately.</li>
 </ol>
